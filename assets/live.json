@@ -7,8 +7,8 @@
    "governor": "https://www.foxnews.com/elections/2026/midterm-results/governor"
   }
  },
- "source_last_updated": "2026-12-04T00:52:55.443Z",
- "fetched_at": "2026-12-04T00:56:09.279Z",
+ "source_last_updated": "2026-12-04T00:56:10.006Z",
+ "fetched_at": "2026-12-04T00:59:27.218Z",
  "ok": true,
  "error": null,
  "chambers": {
@@ -20,17 +20,17 @@
    },
    "up_tonight": 435,
    "total_seats": 435,
-   "remaining": 3,
+   "remaining": 2,
    "parties": {
     "D": {
-     "won": 259,
-     "net_gain": 45,
-     "flipped_to": 48,
+     "won": 260,
+     "net_gain": 46,
+     "flipped_to": 49,
      "majority_called": true
     },
     "R": {
      "won": 173,
-     "net_gain": -45,
+     "net_gain": -46,
      "flipped_to": 3,
      "majority_called": false
     },
@@ -23742,22 +23742,22 @@
    "kind": "house",
    "state": "MN",
    "special": false,
-   "called": false,
+   "called": true,
    "too_close": false,
-   "flipped": false,
+   "flipped": true,
    "runoff": false,
    "pct_in": 99,
-   "winner_party": null,
+   "winner_party": "D",
    "leader_party": "D",
    "margin_pct": 0.1,
    "total_votes": 325991,
-   "called_at": null,
+   "called_at": "2026-12-04T00:54:52.133Z",
    "candidates": [
     {
      "name": "Jake Johnson",
      "party": "D",
      "incumbent": false,
-     "winner": false,
+     "winner": true,
      "votes": 163154,
      "pct": 50.05,
      "photo": null
@@ -23782,12 +23782,16 @@
     }
    ],
    "desks": {
-    "fox": null,
+    "fox": "D",
     "ap": "D",
-    "nbc": null
+    "nbc": null,
+    "nbc_state_ok": true
    },
-   "consensus": null,
-   "consensus_by": []
+   "consensus": "D",
+   "consensus_by": [
+    "Fox News",
+    "AP"
+   ]
   },
   "Senate-AK": {
    "id": "Senate-AK",
@@ -27127,6 +27131,14 @@
  },
  "latest_calls": [
   {
+   "id": "MN-01",
+   "kind": "house",
+   "party": "D",
+   "winner": "Jake Johnson",
+   "flipped": true,
+   "at": "2026-12-04T00:54:52.133Z"
+  },
+  {
    "id": "TN-04",
    "kind": "house",
    "party": "D",
@@ -27517,23 +27529,15 @@
    "winner": "Lakesha Womack",
    "flipped": true,
    "at": "2026-11-05T16:59:11.444Z"
-  },
-  {
-   "id": "NC-13",
-   "kind": "house",
-   "party": "D",
-   "winner": "Paul Barringer",
-   "flipped": true,
-   "at": "2026-11-05T16:59:02.063Z"
   }
  ],
  "desks": {
   "fox": {
    "name": "Fox News",
    "ok": true,
-   "updated": "2026-12-04T00:52:55.443Z",
+   "updated": "2026-12-04T00:56:10.006Z",
    "house": {
-    "D": 259,
+    "D": 260,
     "R": 173,
     "I": 0
    },
@@ -27591,5 +27595,5 @@
   }
  },
  "consensus_rule": "A seat counts as won when two of three decision desks (Fox News, AP, NBC News) call it for the same party. Politico shows AP calls.",
- "desks_checked_at": "2026-12-04T00:56:09.933Z"
+ "desks_checked_at": "2026-12-04T00:59:27.714Z"
 }

@@ -9,8 +9,8 @@
  },
  "source_last_updated": "2026-12-09T09:01:02.800Z",
  "fetched_at": "2026-12-09T09:00:59.789Z",
- "ok": true,
- "error": null,
+ "ok": false,
+ "error": "terminated",
  "chambers": {
   "house": {
    "not_up": {
@@ -27660,7 +27660,7 @@
  "desks": {
   "fox": {
    "name": "Fox News",
-   "ok": true,
+   "ok": false,
    "updated": "2026-12-09T09:01:02.800Z",
    "house": {
     "D": 260,
@@ -27721,5 +27721,6 @@
   }
  },
  "consensus_rule": "A seat counts as won when two of three decision desks (Fox News, AP, NBC News) call it for the same party. Politico shows AP calls.",
- "desks_checked_at": "2026-12-09T09:01:03.605Z"
+ "desks_checked_at": "2026-12-09T09:04:39.357Z",
+ "last_attempt": "2026-12-09T09:04:18.910Z"
 }

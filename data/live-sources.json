@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:35:35.295Z",
+ "updated": "2026-12-13T16:45:25.793Z",
  "about": "Cross-check of Fox News race calls against the outlets in the 2026 Mid-term source sheet, the Financial Times (headlines via Google News) and Ground News. Fox remains the source of calls and vote counts.",
  "sources": [
   {
@@ -5250,6 +5250,17 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa3Axc2V0dExjbGJyeHEyZlc0MXZYbDR4NXU1Ri1fWEd2NFVkdFd6OE9xTXNfeHQ5RnVJLXEwSzNfNlYzZC04dDZ2SU9lZlJIX3pTVDZsV0hsOUpDakFoOFFQUWxGMUZFZWpuT05Gck9yWmdKUW9LdVdCcUM0SVhGMk8zR0FtVkctUm44SUlkNVktbExIV1NZMVVzVlk5bDFnRjRDWFFZaHBsX051MWROZ2doM21LNW41bEJZ?oc=5",
    "title": "New Mexico Gov.-elect Haaland keeps tax secretary, names new labor and broadband leaders",
    "at": "2026-12-11T17:35:57.000Z"
+  },
+  {
+   "race": "LA-05",
+   "name": "Gabe Firment",
+   "party": "R",
+   "result": "won",
+   "publisher": "Ground News",
+   "outlet": "ground.news",
+   "url": "https://ground.news/article/firment-projected-to-win-louisianas-5th-congressional-district",
+   "title": "Republican Gabe Firment Wins Election to U.S. House in Louisiana’s 5th Congressional District – WTOP News",
+   "at": "2026-12-13T16:45:25.791Z"
   }
  ],
  "races": {
@@ -8696,13 +8707,28 @@
    ],
    "disagree": [],
    "reported": []
+  },
+  "LA-05": {
+   "fox_winner": "Patricia Moore",
+   "agree": [],
+   "disagree": [
+    {
+     "publisher": "Ground News",
+     "url": "https://ground.news/article/firment-projected-to-win-louisianas-5th-congressional-district",
+     "title": "Republican Gabe Firment Wins Election to U.S. House in Louisiana’s 5th Congressional District – WTOP News",
+     "winner": "Gabe Firment",
+     "party": "R",
+     "at": "2026-12-13T16:45:25.791Z"
+    }
+   ],
+   "reported": []
   }
  },
  "counts": {
   "sources": 66,
   "read": 66,
   "races_confirmed": 137,
-  "races_disputed": 9,
+  "races_disputed": 10,
   "races_reported_not_called": 0
  }
 }

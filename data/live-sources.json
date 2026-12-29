@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:22:37.090Z",
+ "updated": "2026-12-29T12:25:52.626Z",
  "about": "Cross-check of Fox News race calls against the outlets in the 2026 Mid-term source sheet, the Financial Times (headlines via Google News) and Ground News. Fox remains the source of calls and vote counts.",
  "sources": [
   {
@@ -5371,6 +5371,17 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzF6WkZuME9MZ3pWMUJBanZ1dFBsTU1rdndINm5ha3E1V0VwVENDUGhZeEhFNGtDVjFYbjBrWC0zalkwSzhYNWt2aER0MGRONVBBR0NOdnp4Ui1ZckxaRnAzT3drS1ljc09zZ0NlUmxXWjB5OEs1Y1o4dkZ0bzU4S2RPU0I4eG1tX18zSnZvSzR1MEY0MDVDMUhzTnBqajRlWlZTUzQ3c2lSN0lmdUh4bkt4WmpidkZjTHJZcVZGMVMzZkVK?oc=5",
    "title": "Lujan Grisham reflects on wins, regrets before exit",
    "at": "2026-12-27T13:03:00.000Z"
+  },
+  {
+   "race": "NV-04",
+   "name": "Russell Best",
+   "party": "IA",
+   "result": "won",
+   "publisher": "Las Vegas Review-Journal",
+   "outlet": "reviewjournal.com",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVnh0UFdSOHNPVUExTG8zX3prSTBVMnFHbkdGVk1ycDIzSVkwb09TYzFlRWNHRHU4QVBocWdzTFphd0VOaDBxTGQtXzExeFVyOUpQWUcwVURCcmM4VWI5c21jRzR5N1JSZFhLaDdNZDBRQnJ2TDNHVkF1cEJac3M5OEhVZnBPdkh0SmxMNXdrMlp0QjVBN1dhdVlrQlBDbEktenBydzc4MmN6by15aUlYVUt6cHhIRFB2b1dCR2ZB?oc=5",
+   "title": "‘Like a dream’: Raiders rookie DBs, best friends, thrive together in win",
+   "at": "2026-12-28T03:35:45.000Z"
   }
  ],
  "races": {
@@ -8847,13 +8858,28 @@
    ],
    "disagree": [],
    "reported": []
+  },
+  "NV-04": {
+   "fox_winner": "Steven Horsford",
+   "agree": [],
+   "disagree": [
+    {
+     "publisher": "Las Vegas Review-Journal",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVnh0UFdSOHNPVUExTG8zX3prSTBVMnFHbkdGVk1ycDIzSVkwb09TYzFlRWNHRHU4QVBocWdzTFphd0VOaDBxTGQtXzExeFVyOUpQWUcwVURCcmM4VWI5c21jRzR5N1JSZFhLaDdNZDBRQnJ2TDNHVkF1cEJac3M5OEhVZnBPdkh0SmxMNXdrMlp0QjVBN1dhdVlrQlBDbEktenBydzc4MmN6by15aUlYVUt6cHhIRFB2b1dCR2ZB?oc=5",
+     "title": "‘Like a dream’: Raiders rookie DBs, best friends, thrive together in win",
+     "winner": "Russell Best",
+     "party": "IA",
+     "at": "2026-12-28T03:35:45.000Z"
+    }
+   ],
+   "reported": []
   }
  },
  "counts": {
   "sources": 66,
   "read": 66,
   "races_confirmed": 138,
-  "races_disputed": 10,
+  "races_disputed": 11,
   "races_reported_not_called": 0
  }
 }
